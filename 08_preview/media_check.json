@@ -1,0 +1,154 @@
+{
+  "png": {
+    "files": 240,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "type": "RGB 16 bit",
+    "crc_and_decode": true
+  },
+  "master": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "10.000000",
+        "nb_read_frames": "240"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "10.000000",
+        "nb_read_frames": "469"
+      }
+    ],
+    "format": {
+      "duration": "10.000000"
+    },
+    "file": "FirstLight.mp4",
+    "sha256": "16c638836ccef26f3e63a43ff77fbd8b50691a32fe34f98f7311d3d75fb2b0cf",
+    "samples_lag": 0,
+    "padding_decoded_samples": 256,
+    "mix_correlation": 0.99995688,
+    "fast_start": true
+  },
+  "preview": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "24/1",
+        "start_time": "0.000000",
+        "duration": "10.000000",
+        "nb_read_frames": "240"
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0",
+        "start_time": "0.000000",
+        "duration": "10.000000",
+        "nb_read_frames": "469"
+      }
+    ],
+    "format": {
+      "duration": "10.000000"
+    },
+    "file": "SH010_preview.mp4",
+    "sha256": "ea04851a219aa6a3928d9619e7fda77723a1497e68e4ef969f11a0ad47231100",
+    "samples_lag": 0,
+    "padding_decoded_samples": 256,
+    "mix_correlation": 0.99995688,
+    "fast_start": true
+  },
+  "timeline": {
+    "test": "256x144 luma, +/- 3 frames, minimum MAE",
+    "same_index_best": 240,
+    "other_nearest": [],
+    "mean_mae": 1.4433,
+    "max_mae": 1.636,
+    "changed_pairs": 239
+  },
+  "reexport_matches": true,
+  "render_pairs": [
+    {
+      "frame": 1,
+      "mae_8bit": 0.015555,
+      "p999": 0.2724,
+      "original": "12d9d5135db6cb07798ab6f63cd82f70383f3edc5e5cee01b4890e48de4c7d01",
+      "rerender": "774f22233d93d0bd3d1a95f7d390053344d1c2616c6f14e66b44060ac05cc24e"
+    },
+    {
+      "frame": 61,
+      "mae_8bit": 0.014875,
+      "p999": 0.2763,
+      "original": "d7aa803216175fa0e149ecbf889af059c8fca5b0e3578bda2af5f13db627d146",
+      "rerender": "cc1fd32912009fb977e666b16eb02be94d47bc4ae26462e3303b0b9f0022f6c5"
+    },
+    {
+      "frame": 96,
+      "mae_8bit": 0.014393,
+      "p999": 0.2685,
+      "original": "9ca009bd3faf050072e81e6141fec0f01586a6792d5d19efb100b206762e8066",
+      "rerender": "3782562458412e3c81e64df39a6c5d041f5aa95ed55e492488a67ca0f865a494"
+    },
+    {
+      "frame": 120,
+      "mae_8bit": 0.01785,
+      "p999": 0.2763,
+      "original": "d7cfd1c18ba8eb00ffa71f2c50c0690be4663164575bb41e914b6655077d7bf4",
+      "rerender": "56aae3807e1ebe5d3d7c04b7514aac29960e80e665ad252461f6ab4baadc99e2"
+    },
+    {
+      "frame": 121,
+      "mae_8bit": 0.01821,
+      "p999": 0.2763,
+      "original": "1455ad0c5ea8df5cf7c3ba1f4a7fa6b930116a3b0200058929f8aade711157a1",
+      "rerender": "f0b5be95e9f05350855ba9371bd97828cba58386357a2f5e8d607d825508bc5c"
+    },
+    {
+      "frame": 181,
+      "mae_8bit": 0.019859,
+      "p999": 0.2802,
+      "original": "83369e6cbf89b417b91395aaf081fe3624791352e50348cd9f54b08ad4de07b4",
+      "rerender": "16982ff0fde8c238481b798326b45c24017204c2f01f898a250f9b0d8e5ff738"
+    },
+    {
+      "frame": 204,
+      "mae_8bit": 0.020138,
+      "p999": 0.2763,
+      "original": "00e2d2698b493d3efbdfa605293ebc7c9de9e2a2026324e1faf36fd87b545086",
+      "rerender": "ec264e2f8a71f674bf91362cf923b442bf9b6f3a118cdb3e9df14061acd94551"
+    },
+    {
+      "frame": 231,
+      "mae_8bit": 0.021142,
+      "p999": 0.2802,
+      "original": "eeef805e3e2a042aabadac0102d1ea2bee40940b7db220e15221e4b57e7551f7",
+      "rerender": "eac55dd1554c8b08c8cb794c7c198a2ef0816d74d7310ee9c65de8e2cbfd5afc"
+    },
+    {
+      "frame": 240,
+      "mae_8bit": 0.021822,
+      "p999": 0.2802,
+      "original": "9a60db02a27b623498b35892c079547748a00682e5d2f6ef053ad03602da598f",
+      "rerender": "9f2bd4041153829e64ed55494984b838e2763ac93e67f99652bf74cb82a69854"
+    }
+  ],
+  "metadata": "Only File and Date text fields were removed from the source PNGs for privacy. Compressed image data is unchanged. File hashes reflect this copy."
+}

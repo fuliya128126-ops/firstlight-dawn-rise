@@ -1,0 +1,79 @@
+{
+  "order": 5631,
+  "edition": "DawnRise",
+  "format": "PCM_S24LE 48 kHz 2 ch",
+  "samples_per_channel": 480000,
+  "seconds": 10,
+  "sound_source": "Sound / AudioGen",
+  "cues": [
+    {
+      "cue": "Indicator",
+      "in_s": 0.35,
+      "out_s": 0.95,
+      "peak_s": 0.56494,
+      "source_sha256": "003622c58476b1a085d2f3c6b66a8cbb4a42f5ca416339b02a91e5c949f4fc38",
+      "LUFS": -43.3,
+      "dBTP": -18.0
+    },
+    {
+      "cue": "Unfold",
+      "in_s": 0.9,
+      "out_s": 2.6,
+      "peak_s": 2.52908,
+      "source_sha256": "1bb9c1589f139f815e26eb3d1b977934d81eaab70da133d14d0ff4ef3237120d",
+      "LUFS": -38.0,
+      "dBTP": -21.0
+    },
+    {
+      "cue": "Fan acceleration",
+      "in_s": 3.8,
+      "out_s": 7.8,
+      "peak_s": 6.39208,
+      "source_sha256": "6ab1b3b6fc7b5c1d90a2b6f01d2ca45b226364e4725fb4503a4ba5e860695776",
+      "LUFS": -36.3,
+      "dBTP": -20.0
+    },
+    {
+      "cue": "Air swell",
+      "in_s": 5.5,
+      "out_s": 7.8,
+      "peak_s": 6.59473,
+      "source_sha256": "2fc2cd71e03096f100eb14f62636a4becb0cf3e053f684c02a3cafa20ed51ed3",
+      "LUFS": -31.5,
+      "dBTP": -18.0
+    },
+    {
+      "cue": "Camera tilt",
+      "in_s": 8.2,
+      "out_s": 9.6,
+      "peak_s": 8.966,
+      "source_sha256": "c64aa9eaf0fa025bba7c5fdcd18707131e1d433dfda047f5ea59fb073dfefaaa",
+      "LUFS": -36.9,
+      "dBTP": -21.8
+    }
+  ],
+  "tracks": [
+    {
+      "filename": "Score.wav",
+      "bytes": 2880044,
+      "sha256": "8112f4b6d37aa286b169db462bbd3c4cce2eaf4c476957cb1a90ccbc442755ba",
+      "LUFS": -18.1,
+      "dBTP": -1.8
+    },
+    {
+      "filename": "Servo.wav",
+      "bytes": 2880044,
+      "sha256": "a554b6b291951d8d42960cc440ae21c60a869770c09b28485d0c58e3ee47948b",
+      "LUFS": -34.2,
+      "dBTP": -15.1
+    },
+    {
+      "filename": "Mix.wav",
+      "bytes": 2880044,
+      "sha256": "457017b016dc0bf775a718ce83122c88f1a9098ca72251a9f9ca74c4f3ebd443",
+      "LUFS": -18.1,
+      "dBTP": -1.8
+    }
+  ],
+  "sample_sum_exact": true
+}
